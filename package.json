@@ -47,7 +47,7 @@
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "globals": "^17.11.0",
     "knip": "^6.32.2",
-    "npm-check-updates": "^23.0.2",
+    "npm-check-updates": "^23.1.0",
     "prettier": "^3.9.6",
     "prettier-plugin-astro": "^0.14.1",
     "rehype-slug": "^6.0.0",
